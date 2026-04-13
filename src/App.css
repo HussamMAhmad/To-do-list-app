@@ -1,0 +1,18 @@
+*{
+  box-sizing: border-box;
+}
+body {
+  padding: 0px;
+  margin: 0px ;
+} 
+#root{
+  height: 100vh;
+  background-color: #90caf9;
+  position:relative;
+}
+
+/* custom fonts */
+@font-face {
+  font-family: Pfont;
+  src: url('../public/fonts/OpenSans-Medium.ttf');
+}
