@@ -25,7 +25,7 @@ export default function BoxTasks() {
   
   useEffect(() => {
     dispatch({ type: "localstorage" });
-  },[]);
+  },[dispatch]);
 
   const completed = useMemo(() => {
     return tasks.filter((t) => {
